@@ -9,7 +9,6 @@
 
 ## Paso 1 – Implementación (Pareja 3)
 - Código en la rama develop.
-- Proyecto Maven, Java 17. Ejecución: mvn package y java -jar target/ISO2-2026-GrupoC.04-Testing-P3-1.0-SNAPSHOT.jar
 - Método principal a probar: MotorRecomendacionRiego.recomendar(LecturaSensores)
 - Reglas, decisiones de diseño y pseudocódigo: ver el README del repositorio.
 

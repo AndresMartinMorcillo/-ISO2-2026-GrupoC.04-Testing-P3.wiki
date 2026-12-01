@@ -9,7 +9,7 @@
 
 ## Enlaces
 - Código (rama develop): <[enlace](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/tree/develop/src/main/java/es/uclm/iso2/riego)>
-- README con reglas y pseudocódigo: <enlace>
+- README con reglas y pseudocódigo: <[enlace](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/blob/develop/README.md)>
 - Enunciado: <[enlace](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/blob/develop/T2_ESP_2026-27v1.1.pdf)>
 - Repositorio principal del equipo: <enlace>
 

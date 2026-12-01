@@ -7,6 +7,12 @@
 | Paso 2 – Diseño de casos de prueba | Pareja 1 |
 | Paso 3 – Implementación de pruebas jUnit | Pareja 2 |
 
+## Enlaces
+- Código (rama develop): <enlace>
+- README con reglas y pseudocódigo: <enlace>
+- Enunciado: <enlace>
+- Repositorio principal del equipo: <enlace>
+
 ## Paso 1 – Implementación (Pareja 3)
 - Código en la rama develop.
 - Método principal a probar: MotorRecomendacionRiego.recomendar(LecturaSensores)

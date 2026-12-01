@@ -1,0 +1,20 @@
+# ISO2-2026-GrupoC.04-Testing-P3 – Riego de invernaderos
+
+## Responsables
+| Paso | Pareja |
+|---|---|
+| Paso 1 – Implementación del programa | Pareja 3 |
+| Paso 2 – Diseño de casos de prueba | Pareja 1 |
+| Paso 3 – Implementación de pruebas jUnit | Pareja 2 |
+
+## Paso 1 – Implementación (Pareja 3)
+- Código en la rama develop.
+- Proyecto Maven, Java 17. Ejecución: mvn package y java -jar target/ISO2-2026-GrupoC.04-Testing-P3-1.0-SNAPSHOT.jar
+- Método principal a probar: MotorRecomendacionRiego.recomendar(LecturaSensores)
+- Reglas, decisiones de diseño y pseudocódigo: ver el README del repositorio.
+
+## Paso 2 – Casos de prueba (Pareja 1)
+- Documento: ISO2-2026-GrupoC.04-Testing-P3.pdf (pendiente)
+
+## Paso 3 – Pruebas jUnit (Pareja 2)
+- Rama hotfix. Informe de Surefire y Jacoco (pendiente)

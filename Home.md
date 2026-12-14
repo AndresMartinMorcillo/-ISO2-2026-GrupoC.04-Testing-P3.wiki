@@ -23,4 +23,5 @@ Gonzalo Galdeano García, Óscar Javier Castillo García y Sergio Moreno-Cid Yug
 - Documento: ISO2-2026-GrupoC.04-Testing-P3.pdf (pendiente)
 
 ## Paso 3 – Pruebas jUnit (Pareja 2)
-- Rama hotfix. Informe de Surefire y Jacoco (pendiente)
+Tomas Alberto Castro Torralba y Helena Simarro Rodríguez
+- Tests implementados con JUnit y Maven, a partir de los casos del Paso 2 (each use, pairwise, decisiones y MC/DC).

@@ -4,7 +4,7 @@ Paso 3 de la Parte Testing: implementación en JUnit 5 de los casos de prueba di
  
 | | |
 |---|---|
-| **Pareja** | Pareja 2: Tomás Alberto Castro [completar apellidos y compañeros] |
+| **Pareja** | Pareja 2: Tomás Alberto Castro y Helena Simarro Rodríguez |
 | **Rama** | `hotfix` → [PR #3](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/pull/3) a `develop` |
 | **Comando** | `mvn clean verify` |
 | **Fecha** | 14/12/2026 |

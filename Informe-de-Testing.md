@@ -20,7 +20,7 @@ Resultados generados con `mvn clean verify` a partir de los casos de prueba dise
 |---|---|---|---|
 | ISO2-2026-GrupoC.04-Testing-P3 | 85 % | 83,6 % | 88 % |
 
-Objetivo del enunciado: al menos un 80 % de cobertura. [Se cumple / No se cumple].
+Objetivo del enunciado: al menos un 80 % de cobertura. Se cumple.
 
 <img width="1917" height="262" alt="jacoco" src="https://github.com/user-attachments/assets/44f8dc02-1935-4796-ad83-3689cdd107b1" />
 

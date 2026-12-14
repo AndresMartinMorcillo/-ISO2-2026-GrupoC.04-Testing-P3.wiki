@@ -24,4 +24,10 @@ Gonzalo Galdeano García, Óscar Javier Castillo García y Sergio Moreno-Cid Yug
 
 ## Paso 3 – Pruebas jUnit (Pareja 2)
 Tomas Alberto Castro Torralba y Helena Simarro Rodríguez
+
+| Informe | Estado |
+|---------|--------|
+| Surefire | ✅ 236 tests, 0 fallos |
+| JaCoCo (cobertura mínima del 80 %) | ✅ 83,6 % de líneas · 88,7 % de ramas |
+
 - Tests implementados con JUnit y Maven, a partir de los casos del Paso 2 (each use, pairwise, decisiones y MC/DC).

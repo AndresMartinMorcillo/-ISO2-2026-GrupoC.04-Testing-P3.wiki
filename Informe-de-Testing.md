@@ -74,11 +74,11 @@ Las tablas *pairwise* están en `pairwise_recomendar.csv` y `pairwise_constructo
  
 **Surefire:**
  
-[pegar captura]
+<img width="1547" height="560" alt="image" src="https://github.com/user-attachments/assets/230a1385-78b7-4a4e-ba44-c047ca370dc5" />
  
 **JaCoCo:**
  
-[pegar captura]
+<img width="1347" height="178" alt="image" src="https://github.com/user-attachments/assets/d0d1a810-3a84-44c0-8637-2c4abe86b6f2" />
  
 ---
  

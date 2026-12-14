@@ -14,6 +14,7 @@
 - Repositorio principal del equipo: <[enlace](https://github.com/AndresMartinMorcillo/ISO26-ISO2-C04/wiki)>
 
 ## Paso 1 – Implementación (Pareja 3)
+Gonzalo Galdeano García, Óscar Javier Castillo García y Sergio Moreno-Cid Yugo.
 - Código en la rama develop.
 - Método principal a probar: MotorRecomendacionRiego.recomendar(LecturaSensores)
 - Reglas, decisiones de diseño y pseudocódigo: ver el README del repositorio.

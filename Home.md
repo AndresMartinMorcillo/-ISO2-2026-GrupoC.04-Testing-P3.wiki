@@ -20,7 +20,7 @@ Gonzalo Galdeano García, Óscar Javier Castillo García y Sergio Moreno-Cid Yug
 - Reglas, decisiones de diseño y pseudocódigo: ver el README del repositorio.
 
 ## Paso 2 – Casos de prueba (Pareja 1)
-- Documento: ISO2-2026-GrupoC.04-Testing-P3.pdf (pendiente)
+- Documento: ISO2-2026-GrupoC.04-Testing-P3.pdf(https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/blob/develop/docs/ISO2-2026-GrupoC.04-Testing-P3.pdf)
 
 ## Paso 3 – Pruebas jUnit (Pareja 2)
 Tomas Alberto Castro Torralba y Helena Simarro Rodríguez

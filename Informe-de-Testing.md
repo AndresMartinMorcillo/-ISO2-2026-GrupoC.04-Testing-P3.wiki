@@ -66,7 +66,7 @@ Las tablas *pairwise* están en `pairwise_recomendar.csv` y `pairwise_constructo
 | `Main` | 0 % | – | 0 % |
 | **Total** | **86,0 %** | **88,7 %** | **83,6 %** |
  
-✅ **Objetivo de cobertura del 80 % cumplido** (líneas: 83,6 %). El `pom.xml` incluye la regla `check` de JaCoCo con `haltOnFailure` a `false`: si la cobertura de líneas baja del 80 %, avisa, pero el build no falla.
+✅ **Objetivo de cobertura del 80 % cumplido** (líneas: 83,6 %). El `pom.xml` incluye la regla `check` de JaCoCo con `haltOnFailure` a `true` ([PR #4](https://github.com/AndresMartinMorcillo/-ISO2-2026-GrupoC.04-Testing-P3/pull/4)): si la cobertura de líneas baja del 80 %, la construcción falla.
  
 ---
  
